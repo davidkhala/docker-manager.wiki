@@ -1,2 +1,1 @@
-- get container log file location: ./bash/docker.sh logPath <containerName>
 - after docker login: WARNING! Your password will be stored unencrypted in /home/${USER}/.docker/config.json.
