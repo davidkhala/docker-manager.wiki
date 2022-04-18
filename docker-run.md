@@ -1,6 +1,6 @@
 ## Debug
 ```
-docker run --rm --security-opt label=disabled -v /run/podman/podman.sock:/var/run/docker.sock busybox echo it works
+docker run --rm --security-opt label=disabled -v /var/run/docker.sock:/var/run/docker.sock:Z busybox echo it works
 ```
 
 **Ping the docker socket**
