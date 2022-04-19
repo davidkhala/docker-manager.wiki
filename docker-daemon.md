@@ -34,7 +34,7 @@ sudo systemctl restart docker.service
 ```
 sudo curl -H "Content-Type: application/json" --unix-socket /var/run/docker.sock http://localhost/_ping
 ```
-Or 
+Or **Ping the API endpoint**
 ```
 curl http://localhost:2375/_ping
 ```
