@@ -9,7 +9,8 @@ https://docs.docker.com/engine/install/linux-postinstall/#configure-where-the-do
 ```
 [Service]
 ExecStart=
-ExecStart=/usr/bin/dockerd -H fd:// -H tcp://127.0.0.1:2375
+ExecStart=/usr/bin/dockerd -H unix:///var/run/docker.sock -H tcp://127.0.0.1:2375
+
 ```
 1. restart service
 ```
