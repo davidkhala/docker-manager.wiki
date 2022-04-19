@@ -23,7 +23,7 @@ sudo systemctl restart docker.service
 
 ```
 {
-  "hosts": ["unix:///var/run/docker.sock", "tcp://127.0.0.1:2375"]
+  "hosts": ["unix:///var/run/docker.sock", "tcp://0.0.0.0:2375"]
 }
 ```
 2. `sudo dockerd &`
