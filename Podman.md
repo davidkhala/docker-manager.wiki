@@ -4,6 +4,8 @@ podman直接调用OCI runtime（runC），通过common作为容器进程的管�
 - 对应的，podman使用 [`podman system service --time 0`](https://docs.podman.io/en/latest/markdown/podman-system-service.1.html)，并独立使用socket `unix://$XDG_RUNTIME_DIR/podman/podman.sock`
 - To test
   - `podman system service --time 0 tcp:0.0.0.0:2375`
+  - `sudo curl -H "Content-Type: application/json" http://localhost:2375/_ping`
+  
 ### No default permission for port # <1024
 ```podman run  -d -p 80:80 httpd``` 
 will see `listen tcp 0.0.0.0:80: bind: permission denied`. consider solutions
