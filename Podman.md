@@ -11,3 +11,7 @@ podman直接调用OCI runtime（runC），通过common作为容器进程的管�
 will see `listen tcp 0.0.0.0:80: bind: permission denied`. consider solutions
 - use port >= 1024
 - 配置echo 'net.ipv4.ip_unprivileged_port_start=80' >> /etc/sysctl.conf后可以映射大于等于80的端口
+
+### Troubleshoot
+- `podman info`
+- `podman-remote info`
