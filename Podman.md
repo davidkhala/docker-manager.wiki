@@ -17,6 +17,10 @@ will see `listen tcp 0.0.0.0:80: bind: permission denied`. consider solutions
 Before running exec, you need a manual step, make sure you do have a running container, podman will not take care create one seamingless for you. 
 You need to do like `podman run --rm --detach --name busybox busybox sleep infinity`
 
+## Rootless
+
+### Rootless volume
+https://www.tutorialworks.com/podman-rootless-volumes/
 
 ### Troubleshoot
 - `podman info`
