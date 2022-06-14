@@ -22,6 +22,10 @@ You need to do like `podman run --rm --detach --name busybox busybox sleep infin
 ### Rootless volume
 https://www.tutorialworks.com/podman-rootless-volumes/
 
+### Rootless network
+
+allow container to ping internet: run `sudo sysctl -w "net.ipv4.ping_group_range=0 2000000"` on host
+
 ### Troubleshoot
 - `podman info`
 - `podman-remote info`
