@@ -15,7 +15,7 @@ will see `listen tcp 0.0.0.0:80: bind: permission denied`. consider solutions
 
 ### exec not inline run
 Before running exec, you need a manual step, make sure you do have a running container. 
-You need to do like `podman run --rm --detach --name busybox busybox sleep infinity`
+- Do like `podman run --rm --detach --name busybox busybox sleep infinity`
 
 ## Rootless
 
