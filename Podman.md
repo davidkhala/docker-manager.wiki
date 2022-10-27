@@ -14,7 +14,7 @@ will see `listen tcp 0.0.0.0:80: bind: permission denied`. consider solutions
 - 配置echo 'net.ipv4.ip_unprivileged_port_start=80' >> /etc/sysctl.conf后可以映射大于等于80的端口
 
 ### exec not inline run
-Before running exec, you need a manual step, make sure you do have a running container, podman will not take care create one seamingless for you. 
+Before running exec, you need a manual step, make sure you do have a running container. 
 You need to do like `podman run --rm --detach --name busybox busybox sleep infinity`
 
 ## Rootless
