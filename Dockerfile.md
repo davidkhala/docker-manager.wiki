@@ -1,1 +1,1 @@
-- [Entrypoints vs CMD](https://zhuanlan.zhihu.com/p/30555962)
+- [ENTRYPOINT和CMD的区别](https://zhuanlan.zhihu.com/p/30555962)
