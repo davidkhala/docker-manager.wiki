@@ -1,0 +1,1 @@
+- [Entrypoints vs CMD](https://zhuanlan.zhihu.com/p/30555962)
