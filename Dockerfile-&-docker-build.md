@@ -4,4 +4,4 @@
 - [ARG和ENV的区别](https://refine.dev/blog/docker-build-args-and-env-vars/)
   - `ARG` parameters are applied only during the docker image building process
   - You can pass `ENV` variables not only during the image building but also at runtime when your containers are running
-  - `ARG` can be set during the image build with `--build-arg`
+  - [`ARG` can be set during the image build with `--build-arg`](https://vsupalov.com/docker-build-pass-environment-variables/)
