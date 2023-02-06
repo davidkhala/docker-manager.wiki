@@ -17,17 +17,3 @@ will see `listen tcp 0.0.0.0:80: bind: permission denied`. consider solutions
 Before running exec, you need a manual step, make sure you do have a running container. 
 - Do like `podman run --rm --detach --name busybox busybox sleep infinity`
 
-## Rootless
-
-### Rootless volume
-https://www.tutorialworks.com/podman-rootless-volumes/
-
-### Rootless network
-
-allow container to ping internet: run `sudo sysctl -w "net.ipv4.ping_group_range=0 2000000"` on host
-- [Github workflow env] network create only supports the bridge driver
-
-### Troubleshoot
-- `podman info`
-- `podman-remote info`
-- [API document v4.1](https://docs.podman.io/en/latest/_static/api.html?version=v4.1)
