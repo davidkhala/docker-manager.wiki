@@ -1,0 +1,1 @@
+- [atomicjar acquisition](https://www.docker.com/blog/docker-whale-comes-atomicjar-maker-of-testcontainers/)
