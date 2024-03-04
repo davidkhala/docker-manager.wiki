@@ -9,6 +9,7 @@ Docker Desktop: Settings -> General -> check [Expose daemon on tcp://localhost:2
 
 ![image](https://github.com/davidkhala/docker-manager/assets/7227589/f65880b0-70ed-45da-9d90-33ebcd983802)
 
+Ref: https://blog.bartekr.net/2020/09/01/have-problems-with-docker-desktop-for-windows-home-yeah-me-too/
 ## Configure on linux: systemd vs daemon.json
 https://docs.docker.com/engine/install/linux-postinstall/#configure-where-the-docker-daemon-listens-for-connections
 
@@ -48,4 +49,8 @@ sudo curl -H "Content-Type: application/json" --unix-socket /var/run/docker.sock
 Or **Ping the API endpoint**
 ```
 curl http://localhost:2375/_ping
+```
+Or use another docker host by specifying global flag `-H`
+```
+docker -H tcp://127.0.0.1:2375 ps
 ```
