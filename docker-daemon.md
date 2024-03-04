@@ -4,7 +4,12 @@
 - port 2375 for un-encrypted communication
 - port 2376 for encrypted communication
 
-## Configure: systemd vs daemon.json
+## Configure on Windows
+Docker Desktop: Settings -> General -> check [Expose daemon on tcp://localhost:2375 without TLS]
+
+![image](https://github.com/davidkhala/docker-manager/assets/7227589/f65880b0-70ed-45da-9d90-33ebcd983802)
+
+## Configure on linux: systemd vs daemon.json
 https://docs.docker.com/engine/install/linux-postinstall/#configure-where-the-docker-daemon-listens-for-connections
 
 > Below options are mutual exclusive
