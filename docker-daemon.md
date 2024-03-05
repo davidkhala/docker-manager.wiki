@@ -46,7 +46,7 @@ sudo systemctl restart docker.service
 ## Test
 **Ping the docker socket**
 ```
-curl --unix-socket /var/run/docker.sock http://localhost/_ping
+sudo curl --unix-socket /var/run/docker.sock http://localhost/_ping
 ```
 Or **Ping the API endpoint**
 ```
