@@ -5,9 +5,11 @@
 - port 2376 for TLS communication
 
 ## Configure on Windows
-Docker Desktop: Settings -> General -> check [Expose daemon on tcp://localhost:2375 without TLS]
-
+1. Docker Desktop: Settings -> General -> check [Expose daemon on tcp://localhost:2375 without TLS]
 ![image](https://github.com/davidkhala/docker-manager/assets/7227589/f65880b0-70ed-45da-9d90-33ebcd983802)
+2. Click [Apply & Restart]
+3. [Workaround for Docker Desktop bug]: `Quit Docker Desktop` and then run it again.
+
 
 Ref: https://blog.bartekr.net/2020/09/01/have-problems-with-docker-desktop-for-windows-home-yeah-me-too/
 ## Configure on linux: systemd vs daemon.json
