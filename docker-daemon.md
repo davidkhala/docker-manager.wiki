@@ -13,17 +13,17 @@
 
 
 Ref: https://blog.bartekr.net/2020/09/01/have-problems-with-docker-desktop-for-windows-home-yeah-me-too/
-## Configure on linux: systemd vs daemon.json
+## Configure on linux
 https://docs.docker.com/engine/install/linux-postinstall/#configure-where-the-docker-daemon-listens-for-connections
 
 > inline config and daemon.json config are mutual exclusive
 
 ### config option: inline config 
-`/usr/bin/dockerd -H unix:///var/run/docker.sock -H tcp://0.0.0.0:2375`
+`/usr/bin/dockerd -H unix:///var/run/docker.sock -H tcp://127.0.0.1:2375`
 
 
 ### config option: configured by daemon.json
-1. `sudo vi /etc/docker/daemon.json` and edit like
+1. `sudo vi /etc/docker/daemon.json` or `~/.config/docker/daemon.json` (for rootless) and edit like
 
     ```
     {
