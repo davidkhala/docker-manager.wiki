@@ -32,7 +32,7 @@ https://docs.docker.com/engine/install/linux-postinstall/#configure-where-the-do
     }
     ```
 
-### run option: `systemd`
+### run option: `systemd` (rootful)
 1. configure service
     `sudo systemctl edit docker.service` to add or modify the following lines, substituting your own values.
 
