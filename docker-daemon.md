@@ -1,6 +1,6 @@
 在容器管理的链路中，Docker Engine的实现就是dockerd daemon，它在linux中需要以root运行，dockerd调用containerd，containerd调用containerd-shim，然后才能调用runC。
 - containerd-shim: shim起的作用也就是“垫片”，避免父进程退出影响容器的运行
-
+- 一台机不能跑两个dockerd daemon
 - port 2375 for raw communication
 - port 2376 for TLS communication
 
