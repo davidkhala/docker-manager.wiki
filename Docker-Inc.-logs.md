@@ -1,1 +1,2 @@
 - [atomicjar acquisition](https://www.docker.com/blog/docker-whale-comes-atomicjar-maker-of-testcontainers/)
+- [Certification: DCA](https://training.mirantis.com/certification/dca-certification-exam/)
