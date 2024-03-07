@@ -2,6 +2,8 @@
 - containerd-shim: shim起的作用也就是“垫片”，避免父进程退出影响容器的运行
 - convention: port 2375 for raw communication
 - convention: port 2376 for TLS communication
+- No multiple dockerd in same machine simutaneously
+  - `failed to start daemon, ensure docker is not running or delete /var/run/docker.pid: process with PID 131867 is still running`
 - ![image](https://github.com/davidkhala/docker-manager/assets/7227589/309bebe8-fce0-4cdf-8f6b-88b9f78e1145)
 
 
